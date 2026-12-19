@@ -11,6 +11,7 @@ tools:
   - 88c240872a65
   - 8f9f06995f98
   - 9e3e80cc4ad4
+  - b7c5344b12de
   - d10bdad2fd17
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -23,6 +24,7 @@ tools:
   - 72472698a2df
   - 7594365c546b
   - 875d0f36d66f
+  - baeffe7bfe47
   - ebb0dcdb621a
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -36,6 +38,7 @@ tools:
   owner: iuc
   revisions:
   - 6de3e77073ad
+  - d8a24ac0c3e4
   - dfefaf2bab95
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -68,6 +71,7 @@ tools:
   revisions:
   - 14ddfc8ffb93
   - 7518ee87b53d
+  - 9942ffb676fe
   - a96f3ad4e0d8
   - de387b2b2803
   tool_panel_section_id: assembly
@@ -76,6 +80,7 @@ tools:
   owner: nml
   revisions:
   - 05c394313b1c
+  - 5381d83e9492
   - 99ecfdafc64f
   - e731ea24e48d
   - fd128c111ab0
@@ -85,6 +90,7 @@ tools:
   owner: iuc
   revisions:
   - 2dcd07f40204
+  - 691bdc4cc8f0
   - 80d1250bd5fd
   - 8b6d0d85252b
   - 8dee0218ac7d
@@ -96,6 +102,7 @@ tools:
   owner: iuc
   revisions:
   - 11e5408fd238
+  - fbe0be7dcfab
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: rnaspades
@@ -108,6 +115,7 @@ tools:
   - 53c2bc8c2ae3
   - 5fc94b3a4704
   - 675ee1aa5952
+  - 87ab790abdf6
   - 9e58ff014088
   - a8a278849c18
   - e122f9101584
@@ -118,6 +126,7 @@ tools:
   revisions:
   - 48cf45a53456
   - 6357b127161e
+  - 9c9646309b04
   - b65a43f70b99
   - d159735a6a9f
   - d5fb354f745d
@@ -128,6 +137,7 @@ tools:
   owner: iuc
   revisions:
   - 037f9927c4ff
+  - 2c86bbf5db00
   - 4a01e0d2892c
   - 6b5a5842531e
   - 7e27faaad80e
@@ -139,6 +149,7 @@ tools:
   owner: iuc
   revisions:
   - 34305b013402
+  - 3f9338d118f6
   - 655fa188c3cc
   - 9678993ca5bd
   - ad8b536d1caa
@@ -153,6 +164,7 @@ tools:
   - 604782a8a53a
   - 7490b213baa9
   - 904bf932cf78
+  - b321487d5cd9
   - c33a476f4001
   - d89ced9439f3
   tool_panel_section_id: assembly
@@ -166,11 +178,13 @@ tools:
   - 7bb235ff0746
   - 85fb02c43042
   - 8cc856b935ee
+  - d2ebe2f4ac68
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: spades_metaviralspades
   owner: iuc
   revisions:
+  - 02e9389b4517
   - 2a10645aeadd
   - 328aa71f0f3c
   - 5b26685e5d3b
@@ -187,6 +201,7 @@ tools:
   - 8d1af5db538d
   - ad80238462c1
   - d9f6a00b6db7
+  - eb04ae2c1f21
   - ee17a294d3a3
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -196,6 +211,7 @@ tools:
   - 33368fec3b70
   - 7897763d14ec
   - b8c00ce5dfa0
+  - d55d7058fb39
   - d5887ace0dd4
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -204,6 +220,7 @@ tools:
   revisions:
   - 067592b6b312
   - 21e491ad532a
+  - 855c9a83bfb4
   - 94fe43e75ddc
   - b2860df42e16
   - b9e31c5c01c7
@@ -227,6 +244,7 @@ tools:
   revisions:
   - 045c7c3d8e59
   - 0ee0c3089254
+  - 202ac9dc920f
   - 366a11d316a7
   - 3f7be05a1597
   - 5bec28269d95
@@ -245,6 +263,7 @@ tools:
   - 29151e779524
   - 76d4cbefff85
   - a315c25dc813
+  - bded6226d503
   - e9bd16ba5ebd
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -274,6 +293,7 @@ tools:
   owner: iuc
   revisions:
   - 01210c4e9144
+  - 0bace381c9fd
   - 3169a38c2656
   - b2f674562a18
   tool_panel_section_id: assembly
@@ -298,6 +318,7 @@ tools:
 - name: salsa
   owner: iuc
   revisions:
+  - 58a870ef434c
   - 9a22227bb6d0
   - ba7b0f11e470
   - f77f7a7f3b83
@@ -308,6 +329,7 @@ tools:
   revisions:
   - 02831bf9e95f
   - 2b16ba799da9
+  - 3564aad9edde
   - 511e5e3cd55e
   - 79b48f02db49
   - 8fef980d48b5
@@ -321,11 +343,13 @@ tools:
   - 44c66e8d21e6
   - 6c571966cfb9
   - 7c9417381ad5
+  - ff04a9ac5b46
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: pretext_graph
   owner: iuc
   revisions:
+  - 61ac10a8d54b
   - 75b4a2298714
   - eca7d3a0c5f2
   tool_panel_section_id: assembly
@@ -333,6 +357,7 @@ tools:
 - name: gfastats
   owner: bgruening
   revisions:
+  - 10dc0f5a82e2
   - 2b8b4cacb83d
   - 3ef480892a9f
   - 3fba9c77550a
@@ -348,6 +373,7 @@ tools:
   revisions:
   - 39495e107274
   - 425e63adcc5d
+  - 6756b34312cd
   - d87433f2a54d
   - fc925f53cae7
   tool_panel_section_id: assembly
@@ -357,30 +383,35 @@ tools:
   revisions:
   - 015283de3004
   - 24e471d13fe9
+  - 806d8eeb716b
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: velvet
   owner: devteam
   revisions:
   - 920677cd220f
+  - e0e4fc474b07
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: aegean_parseval
   owner: iuc
   revisions:
   - 1b52f0c8ad7f
+  - c8faf125cfa3
   - d6c074a93c51
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: mitohifi
   owner: bgruening
   revisions:
+  - 2853471f753d
   - 99ddbf037d98
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: rnaquast
   owner: iuc
   revisions:
+  - 734fbbd94307
   - 8e66f695d859
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -390,12 +421,14 @@ tools:
   - 5412142130ad
   - 55a53b5e308d
   - 56bb29747b4d
+  - b507ad3fe6ce
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: pairtools_parse
   owner: iuc
   revisions:
   - 44cb74c154bc
+  - a5876cca7b05
   - b0a1f128fa15
   - d3a7b17714c1
   tool_panel_section_id: assembly
@@ -405,6 +438,7 @@ tools:
   revisions:
   - 8cffb8fc34f0
   - 8ed44487c834
+  - cbc4a0eb290a
   - fdd073110081
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -413,6 +447,7 @@ tools:
   revisions:
   - 060f0fed864e
   - 39df08e91cdf
+  - 3b91601ad5df
   - 53d73d58e105
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -421,6 +456,7 @@ tools:
   revisions:
   - 6cbca5661205
   - 81fc1418fbfb
+  - 88926bef8e75
   - c20a07c9237b
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
